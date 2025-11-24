@@ -1,0 +1,72 @@
+!DOCTYPE html
+html lang=zh-TW
+head
+    meta charset=UTF-8
+    meta name=viewport content=width=device-width, initial-scale=1.0
+    title我的 AI 工具箱title
+    script src=httpscdn.tailwindcss.comscript
+    link href=httpscdnjs.cloudflare.comajaxlibsfont-awesome6.0.0cssall.min.css rel=stylesheet
+    style
+        body { background-color #0f172a; color white; }
+        .tool-card { transition all 0.3s ease; }
+        .tool-cardhover { transform translateY(-5px); box-shadow 0 10px 20px rgba(0,0,0,0.3); border-color #38bdf8; }
+    style
+head
+body class=min-h-screen flex flex-col items-center py-12 px-4
+
+    header class=text-center mb-12
+        h1 class=text-4xl mdtext-5xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-purple-500 mb-4
+            My Vibe Toolbox
+        h1
+        p class=text-gray-400由 AI 協助生成的個人工具集p
+    header
+
+    div class=grid grid-cols-1 mdgrid-cols-2 lggrid-cols-3 gap-6 max-w-6xl w-full
+
+        a href=badge.html class=tool-card group bg-slate-800 border border-slate-700 rounded-2xl p-6 cursor-pointer relative overflow-hidden
+            div class=absolute top-0 right-0 p-4 opacity-10 group-hoveropacity-20 transition
+                i class=fa-solid fa-id-card text-8xl text-blue-400i
+            div
+            div class=relative z-10
+                div class=w-12 h-12 bg-blue-50020 rounded-lg flex items-center justify-center mb-4 text-blue-400
+                    i class=fa-solid fa-id-card text-xli
+                div
+                h3 class=text-xl font-bold mb-2識別證產生器h3
+                p class=text-gray-400 text-sm自動生成集團會議識別證，支援批量導出。p
+            div
+        a
+
+        a href=# class=tool-card group bg-slate-800 border border-slate-700 rounded-2xl p-6 cursor-pointer relative overflow-hidden opacity-50
+            div class=absolute top-0 right-0 p-4 opacity-10
+                i class=fa-solid fa-utensils text-8xl text-green-400i
+            div
+            div class=relative z-10
+                div class=w-12 h-12 bg-green-50020 rounded-lg flex items-center justify-center mb-4 text-green-400
+                    i class=fa-solid fa-utensils text-xli
+                div
+                h3 class=text-xl font-bold mb-2午餐吃什麼 (開發中)h3
+                p class=text-gray-400 text-sm選擇困難症救星，幫你決定今天的午餐。p
+            div
+        a
+
+        a href=# class=tool-card group bg-slate-800 border border-slate-700 rounded-2xl p-6 cursor-pointer relative overflow-hidden opacity-50
+            div class=absolute top-0 right-0 p-4 opacity-10
+                i class=fa-solid fa-gamepad text-8xl text-purple-400i
+            div
+            div class=relative z-10
+                div class=w-12 h-12 bg-purple-50020 rounded-lg flex items-center justify-center mb-4 text-purple-400
+                    i class=fa-solid fa-gamepad text-xli
+                div
+                h3 class=text-xl font-bold mb-2貪吃蛇遊戲 (敬請期待)h3
+                p class=text-gray-400 text-sm經典復古遊戲，打發時間專用。p
+            div
+        a
+
+    div
+
+    footer class=mt-16 text-gray-500 text-sm
+        &copy; 2025 Designed by Vibe Coding
+    footer
+
+body
+html
